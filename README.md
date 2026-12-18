@@ -1,4 +1,4 @@
-[![arckhe-cchooks — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-cchooks/)
+[![arckhe-cchooks — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-cchooks/guia/)
 
 # cchooks — Hooks do Claude Code
 
@@ -26,6 +26,6 @@ Cada trilha é uma página v4 independente (estado isolado por `<meta name="curs
 
 ## Publicado em
 
-GitHub Pages: https://linnoff88-dev.github.io/arckhe-cchooks/
+GitHub Pages: https://linnoff88-dev.github.io/arckhe-cchooks/guia/
 
 > Conteúdo educativo sobre hooks do Claude Code — no formato-curso ARCKHÉ AI v4.
